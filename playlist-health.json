@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-02",
   "channels": [
     {
       "id": "ChannelOne.ru",
@@ -19,7 +19,7 @@
     {
       "id": "NTV.ru",
       "status": "replaced",
-      "reason": "no_compatible_variant",
+      "reason": "network_or_decode_error",
       "url": "https://cdn-dvr.ntv.ru/ntv0_hd/tracks-v2a1/mono.ts.m3u8"
     },
     {
