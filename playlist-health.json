@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-05",
   "channels": [
     {
       "id": "ChannelOne.ru",
@@ -18,8 +18,8 @@
     },
     {
       "id": "NTV.ru",
-      "status": "healthy",
-      "reason": "ok"
+      "status": "unresolved",
+      "reason": "network_or_decode_error"
     },
     {
       "id": "Channel5.ru",
