@@ -18,8 +18,8 @@
     },
     {
       "id": "NTV.ru",
-      "status": "unresolved",
-      "reason": "network_or_decode_error"
+      "status": "healthy",
+      "reason": "ok"
     },
     {
       "id": "Channel5.ru",
