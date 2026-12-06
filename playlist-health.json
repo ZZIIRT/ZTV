@@ -18,9 +18,8 @@
     },
     {
       "id": "NTV.ru",
-      "status": "replaced",
-      "reason": "network_or_decode_error",
-      "url": "https://cdn-dvr.ntv.ru/ntv0_hd/tracks-v2a1/mono.ts.m3u8"
+      "status": "unresolved",
+      "reason": "network_or_decode_error"
     },
     {
       "id": "Channel5.ru",
