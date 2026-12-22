@@ -3,8 +3,8 @@
   "channels": [
     {
       "id": "ChannelOne.ru",
-      "status": "restricted",
-      "reason": "restricted"
+      "status": "unresolved",
+      "reason": "network_or_decode_error"
     },
     {
       "id": "Russia1.ru",
