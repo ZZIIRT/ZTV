@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-25",
+  "checked_on": "2026-12-26",
   "channels": [
     {
       "id": "ChannelOne.ru",
@@ -93,8 +93,8 @@
     },
     {
       "id": "TNT.ru",
-      "status": "unresolved",
-      "reason": "network_or_decode_error"
+      "status": "restricted",
+      "reason": "restricted"
     },
     {
       "id": "RBKTV.ru",
