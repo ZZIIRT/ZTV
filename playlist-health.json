@@ -43,8 +43,8 @@
     },
     {
       "id": "OTR.ru",
-      "status": "unresolved",
-      "reason": "network_or_decode_error"
+      "status": "restricted",
+      "reason": "restricted"
     },
     {
       "id": "TVCentr.ru",
